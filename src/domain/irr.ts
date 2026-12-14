@@ -73,7 +73,6 @@ export function computeIrr(cashFlows: IrrCashFlow[]): number | null {
   }
 
   // --- Bisection Method (Fallback) ---
-  let mid = 0;
   let npvLow = calculateNpv(low, sortedFlows, baseDate);
   const npvHigh = calculateNpv(high, sortedFlows, baseDate);
 
@@ -82,7 +81,7 @@ export function computeIrr(cashFlows: IrrCashFlow[]): number | null {
   }
 
   for (let i = 0; i < MAX_ITERATIONS; i++) {
-    mid = (low + high) / 2;
+    const mid = (low + high) / 2;
     const npvMid = calculateNpv(mid, sortedFlows, baseDate);
 
     if (Math.abs(npvMid) < TOLERANCE) {

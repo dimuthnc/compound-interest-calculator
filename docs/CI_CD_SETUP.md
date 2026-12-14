@@ -76,14 +76,14 @@ This project uses **GitHub Actions** for continuous integration and deployment. 
 
 **Steps**:
 1. **Checkout repository**
-2. **Setup Node.js 20.x** with npm caching
+2. **Setup Node.js 24.x** with npm caching
 3. **Install dependencies** (`npm ci`)
 4. **Lint code** (`npm run lint`)
 5. **Run unit tests** (Vitest)
 6. **Build application** (TypeScript compilation + Vite bundle)
 7. **Upload build artifact** (dist folder)
 
-**Matrix**: Node.js 20.x (can be expanded)
+**Matrix**: Node.js 24.x (can be expanded)
 
 **Duration**: ~3-5 minutes
 
@@ -94,7 +94,7 @@ This project uses **GitHub Actions** for continuous integration and deployment. 
 
 **Steps**:
 1. **Checkout repository**
-2. **Setup Node.js 20.x** with npm caching
+2. **Setup Node.js 24.x** with npm caching
 3. **Install dependencies** (`npm ci`)
 4. **Install Playwright browsers** (browser-specific)
 5. **Run E2E tests** on assigned browser
@@ -259,7 +259,7 @@ concurrency:
 ## Performance Optimization
 
 ### Caching Strategy
-- **npm dependencies**: Cached by `actions/setup-node@v4`
+- **npm dependencies**: Cached by `actions/setup-node@v7`
 - **Playwright browsers**: Installed per run (browsers cached by GitHub Actions)
 
 ### Parallel Execution
