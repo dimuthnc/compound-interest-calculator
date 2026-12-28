@@ -338,7 +338,7 @@ Each fund is represented by a different colored line. The x-axis shows valuation
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS recommended).
+- [Node.js](https://nodejs.org/) 22.12+ (24.x LTS recommended; this is what CI uses).
 - [pnpm](https://pnpm.io/), [npm](https://www.npmjs.com/), or [yarn](https://yarnpkg.com/) for dependency management.
 
 ### Installation
